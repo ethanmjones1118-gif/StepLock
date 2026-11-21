@@ -1,0 +1,9 @@
+name = "steplock"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+# Keep the API key and any variables set in the Cloudflare dashboard on deploy.
+keep_vars = true
+
+# Only the main workers.dev address, no extra preview links.
+preview_urls = false
